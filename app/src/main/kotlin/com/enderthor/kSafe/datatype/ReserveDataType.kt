@@ -79,8 +79,6 @@ class ReserveDataType(
             setTextViewText(R.id.field_text_main, frame.main.take(9))
             setTextViewText(R.id.field_text_hint, frame.hint.take(9))
             setViewVisibility(R.id.field_text_hint, if (frame.hint.isEmpty()) View.GONE else View.VISIBLE)
-            setInt(R.id.field_text_main, "setGravity", android.view.Gravity.CENTER)
-            setInt(R.id.field_text_hint, "setGravity", android.view.Gravity.CENTER)
         }
 
     private fun render(config: ViewConfig, enabled: Boolean?, view: PacingView?): RemoteViews =
